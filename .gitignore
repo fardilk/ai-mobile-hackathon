@@ -1,0 +1,15 @@
+node_modules/
+venv/
+.next/
+.vercel/
+dist/
+build/
+graphify-out/
+.env
+.env.local
+*.log
+
+# Secrets — JANGAN pernah commit (mengandung API key)
+**/credential.md
+**/credential*.md
+**/*.secret
